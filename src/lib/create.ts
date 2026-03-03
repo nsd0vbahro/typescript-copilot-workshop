@@ -42,8 +42,5 @@ function getPokemonFromFormValues(){
 }
 
 function resetFormValues(){
-    (document.getElementById("create-name") as HTMLInputElement).value = '';
-    (document.getElementById("create-base-experience") as HTMLInputElement).value = '';
-    (document.getElementById("create-height") as HTMLInputElement).value = '';
-    (document.getElementById("create-weight") as HTMLInputElement).value = '';
+
 }

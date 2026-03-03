@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function() {
     addPokemonToPokeball(pokemon)
   });
 
-  updatePokeballCounter(pokemons.length);
+  updatePokeballCounter(pokemons);
 });
 
 export function openModal () {
@@ -20,8 +20,7 @@ export function openModal () {
 }
 
 export function closeModal () {
-  const modal: HTMLElement | null = document.getElementById('pokeball-modal-container');
-  modal!.style.display = 'none';
+
 }
 
 export function catchPokemon(customPokemon?: CaughtPokemon) {
