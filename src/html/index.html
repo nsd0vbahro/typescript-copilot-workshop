@@ -1,0 +1,75 @@
+<div class="main-content">
+    <button class="create-button" onclick="Lib.create.openCreateForm()">CREATE POKEMON</button>
+    <button class="pokeball" onclick="Lib.pokeball.openModal()">
+        Pokeball
+        <span class="pokeball-counter">0</span>
+    </button>
+    <div class="search-component">
+        <img
+        class="pokemon-logo"
+        src="./../assets/images/pokemonLogo.png"
+        />
+        
+        <div class="search-title">QUERY TOOL</div>
+            <form class="search-form" onsubmit="return false">
+                <input class="search-field" type="text" placeholder="Search Pokemon..."/>
+                <button class="search-button" type="button" onclick="Lib.search.searchForPokemon()">
+                    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+                </button>
+                <p id="output"></p>
+            </form>  
+        <div
+        id="error-message"
+        class="search-content-left"
+        style="display: none"
+        >
+        The specified Pokemon could not be found
+        </div>
+        <div id="detail-display" style="display: none">
+            <img id="detail-image"/>
+            <div id="detail-list" >
+                <div id="detail-labels">
+                    <div>ID:</div>
+                    <div>name:</div>
+                    <div>base_experience:</div>
+                    <div>height:</div>
+                    <div>weight:</div>
+                </div>
+                <div id="detail-contents">
+                    <div id="detail-contents-id"></div>
+                    <div id="detail-contents-name"></div>
+                    <div id="detail-contents-xp"></div>
+                    <div id="detail-contents-height"></div>
+                    <div id="detail-contents-weight"></div>
+                </div>
+            </div>
+            <div>
+                <button id="catch-button" onclick="Lib.pokeball.catchPokemon()">CATCH!</button>
+            </div>
+        </div>
+        <div id="create-form-component">
+            <form id="create-form" style="display: none">
+                <input id="create-name" type="text" placeholder="Name"/>
+                <input id="create-base-experience" type="text" placeholder="Base Experience"/>
+                <input id="create-height" type="text" placeholder="Height"/>
+                <input id="create-weight" type="text" placeholder="Weight"/>
+                <button id="create-submit" type="button" onclick="Lib.create.createPokemon()">
+                    SUBMIT 
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div id="pokeball-modal-container">
+    <div class="pokeball-modal-backdrop" onclick="Lib.pokeball.closeModal()"></div>
+    <div class="pokeball-modal-content">
+        <div id="pokeball-modal-title">
+            POKEBALL
+        </div>
+        <div id="pokeball-modal-list">
+        </div>
+    </div>
+</div>
+
+<script src="https://kit.fontawesome.com/a8b7e77bfd.js" crossorigin="anonymous"></script>

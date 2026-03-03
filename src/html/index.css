@@ -1,0 +1,272 @@
+.main-content {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+}
+
+.search-component {
+  max-width: 475px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  justify-content: flex-start;
+  border-radius: 5px;
+  font-family: "pokemon_dp_proregular";
+}
+
+.pokemon-logo {
+  width: 450px;
+  height: 187px;
+  margin: 20px;
+}
+
+.search-title {
+  margin-top: -10px;
+  font-size: 36px;
+  letter-spacing: 10px;
+  margin-bottom: 30px;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.search-field {
+  border: 2px solid rgb(128, 128, 128);
+  color: rgb(128, 128, 128);
+  border-radius: 10px;
+  margin: 5px;
+  height: 55px;
+  width: 420px;
+  padding: 12px;
+  font-family: 'pokemon_dp_proregular';
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.search-field:focus-within {
+  color: black;
+}
+
+.search-button {
+  border: 2px solid rgb(128, 128, 128);
+  height: 55px;
+  width: 55px;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+.create-button {
+  position: fixed;
+  right: 160px;
+  top: 20px;
+  border: 2px solid rgb(128, 128, 128);
+  height: 55px;
+  width: 165px;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+.pokeball {
+  position: fixed;
+  z-index: 1;
+  top: 20px;
+  right: 20px;
+  padding: 16px;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  cursor: pointer;
+}
+
+.pokeball-counter {
+  position: absolute;
+  padding: 3px;
+  width: 16px;
+  height: 16px;
+  background-color: #a0a0a0;
+  border-radius: 50%;
+  top: 40px;
+  left: -5px;
+}
+
+@font-face {
+  font-family: 'pokemon_dp_proregular';
+  src: url('../assets/fonts/pokemon-dp-pro-webfont.woff2') format('woff2'), url('../assets/fonts/pokemon-dp-pro-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  font-family: 'pokemon_dp_proregular';
+}
+
+#error-message {
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  width: 455px;
+  height: 30px;
+  background-color: #ff8080;
+  border-radius: 10px;
+  font-size: 24px;
+  letter-spacing: 0.5px;
+}
+
+#detail-image {
+  width: 192px;
+  height: 192px;
+}
+
+#detail-list {
+  width: 400px;
+  padding: 10px;
+  padding-top: 4px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 26px;
+}
+
+#detail-list:focus-within {
+  color: black;
+}
+
+#detail-contents {
+  text-align: right;
+  width: 180px;
+  display: block;
+}
+
+#detail-labels {
+  width: 180px;
+}
+
+#detail-display {
+  border: 2px solid rgb(128, 128, 128);
+  color: rgb(128, 128, 128);
+  border-radius: 10px;
+  width: 457px;
+  height: 500px;
+  padding: 12px;
+  margin: 5px;
+  font-size: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#detail-display:focus-within, #detail-display:hover {
+  color: black;
+  border-color: black;
+}
+
+#catch-button {
+  border: 2px solid rgb(128, 128, 128);
+  height: 55px;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+#create-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  justify-content: flex-start;
+  margin-right: 65px;
+}
+
+#create-form input {
+  height: 55px;
+  width: 420px;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 10px;
+  border: 2px solid rgb(128, 128, 128);
+  font-size: 24px;
+  font-family: "pokemon_dp_proregular";
+  letter-spacing: 1px;
+}
+
+#create-submit {
+  border: 2px solid rgb(128, 128, 128);
+  height: 55px;
+  width: 165px;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+#pokeball-modal-container {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.pokeball-modal-content {
+  border: 2px solid rgb(128, 128, 128);
+  border-radius: 10px;
+  min-width: 292px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+}
+
+.pokeball-modal-backdrop {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+#pokeball-modal-title {
+  margin: 20px 20px 0px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 30px;
+  letter-spacing: 6px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+#pokeball-modal-list {
+  margin: 20px;
+  margin-top: 10px;
+}
+
+#pokeball-modal-list div {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+#pokeball-modal-list img {
+  width: 50px;
+}
+
+#pokeball-modal-list button {
+  font-size: 16px;
+}
