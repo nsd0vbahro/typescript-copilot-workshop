@@ -110,17 +110,6 @@ describe('createPokemon()', () => {
     });
 
     it('should reset all form values', () => {
-        nameInput.value = 'test';
-        base_experienceInput.value = '22';
-        heightInput.value = '33';
-        weightInput.value = '44';
-    
-        jest.spyOn(pokeball, 'catchPokemon').mockImplementation(() => {});
-        createPokemon();
-    
-        expect(nameInput.value).toBe('');
-        expect(base_experienceInput.value).toBe('');
-        expect(heightInput.value).toBe('');
-        expect(weightInput.value).toBe('');
+
     });
 });

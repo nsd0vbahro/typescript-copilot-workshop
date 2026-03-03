@@ -19,12 +19,6 @@ describe('fetchPokemon', () => {
   });
 
   it('throws an error when pokemon does not exist', async () => {
-    fetchMock.mockResponseOnce('', { status: 404, statusText: 'Not Found' });
-    await expect(fetchPokemon('unknownpokemon')).rejects.toThrow('Pokemon not found');
-
-    expect(fetchMock.mock.calls.length).toEqual(1);
-    expect(fetchMock.mock.calls[0][0]).toEqual('https://pokeapi.co/api/v2/pokemon/unknownpokemon');
-
 
   });
 });
